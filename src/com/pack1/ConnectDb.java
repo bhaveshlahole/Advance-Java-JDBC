@@ -13,7 +13,7 @@ public class ConnectDb {
     String driver = "oracle.jdbc.OracleDriver";
     String dbUrl = "jdbc:oracle:thin:@localhost:1521:xe";
     String uName = "bahvesh";
-    String pwd = "tiger";
+    String pwd = "****";
 
     void connect() {
 
